@@ -55,7 +55,7 @@
     "govuk-frontend": "6.6.0",
     "hapi-pino": "13.0.0",
     "hapi-pulse": "4.0.0",
-    "ioredis": "5.11.1",
+    "ioredis": "6.1.0",
     "lodash": "4.18.1",
     "nunjucks": "3.2.4",
     "pino": "10.4.0"
